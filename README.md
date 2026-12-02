@@ -1,5 +1,5 @@
 
-# Tutoría360 | Academic Management System
+# Tutoría360 | Sistema de gestión académica
 
 Sistema web de gestión de tutorías académicas desarrollado
 para la Universidad Politécnica de San Luis Potosí.
